@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background-color: #23252c;
+}
+
+.card {
+  width: 400px;
+  height: 400px;
+  margin: 5%;
+  display: flex;
+  flex-direction: column;
+  background-color: #1a1b21;
+  border-radius: 20px;
+}
+
+.card > img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #ffffff;
+  background-color: #1a1b21;
+}
+
+.info-text {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  margin: 5px;
+  font-size: 16px;
+}
+
+.info > .buttons {
+  display: flex;
+  justify-content: center;
+  flex-direction: space-around;
+  margin-top: 10px;
+}
+
+.button-email {
+  width: 100px;
+  height: 30px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.button-linkedin {
+  width: 100px;
+  height: 30px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.about {
+  color: #ffffff;
+  background-color: #1a1b21;
+  padding: 5%;
+}
+
+.interests {
+  color: #ffffff;
+  background-color: #1a1b21;
+  padding: 5%;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 5%;
+  padding-bottom: 10%;
+  color: #ffffff;
+  background-color: #1a1b21;
+  border-radius: 0px 0px 20px 20px;
+}
+
+.footer > img {
+  width: 40px;
+  height: 40px;
+  border-radius: 20%;
+}
