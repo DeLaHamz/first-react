@@ -10,27 +10,27 @@ body {
 
 .card {
   width: 400px;
-  height: 400px;
+  max-width: 400px;
   margin: 5%;
   display: flex;
   flex-direction: column;
   background-color: #1a1b21;
   border-radius: 20px;
+  overflow: hidden;
 }
 
 .card > img {
-  width: 400px;
-  height: 400px;
+  width: 100%;
+  height: 300px;
   object-fit: cover;
-  display: flex;
-  justify-content: center;
-  padding: 20px;
+  padding: 15%;
+  display: block;
 }
 
 .info {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  align-items: center;
   color: #ffffff;
   background-color: #1a1b21;
 }
@@ -46,8 +46,8 @@ body {
 
 .info > .buttons {
   display: flex;
-  justify-content: center;
-  flex-direction: space-around;
+  justify-content: space-around;
+  flex-direction: row;
   margin-top: 10px;
 }
 
@@ -64,12 +64,7 @@ body {
   cursor: pointer;
 }
 
-.about {
-  color: #ffffff;
-  background-color: #1a1b21;
-  padding: 5%;
-}
-
+.about,
 .interests {
   color: #ffffff;
   background-color: #1a1b21;
